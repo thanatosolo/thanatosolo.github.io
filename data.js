@@ -75,6 +75,7 @@ var L4 = [
     source: "https://www.pipimh123.com/book/3137",
     desc: "张楚岚爷爷的坟被刨，神秘少女冯宝宝出现，异人世界的大门就此打开。",
     chapters: [
+    { title: "788 入职", url: "https://www.pipimh123.com/chapter/1128387" },
     { title: "787 汇合", url: "https://www.pipimh123.com/chapter/1123007" },
     { title: "786 封闭", url: "https://www.pipimh123.com/chapter/1121201" },
     { title: "785 高端局", url: "https://www.pipimh123.com/chapter/1120380" },
